@@ -229,6 +229,15 @@
   }
 }
 
+@media (max-width: 600px){
+  .facts-two-column {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+}
+
 /*@media (max-width: 700px) {
   .container {
     padding: 2rem 1rem;

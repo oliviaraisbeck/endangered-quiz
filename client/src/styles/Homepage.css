@@ -323,8 +323,13 @@
     display: flex;
     justify-content: space-between;
   }
+}
 
-  
+@media (max-width: 600px){
+  .logo-img-wrapper{
+    display: none;
+  }
+
 }
 
 @media (max-width: 480px) {
