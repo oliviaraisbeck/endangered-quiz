@@ -390,9 +390,50 @@
     max-width: 70%;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
     margin: 0.4rem;
-  }
-  .traits-list > :nth-child(even) {
-    align-self: flex-start; 
+    font-size: 16px;
+  
   }
   
+}
+
+@media (max-width: 600px){
+  .results-header-grid{
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+    "info polaroid"
+    "buttons  buttons"
+    "why  why";
+  }
+
+  .polaroid{
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+  }
+
+  .animal-info {
+    grid-area: info;
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+
+  .traits-grid{
+    grid-template-columns: 1fr; 
+  }
+  .traits-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+  }
+
+ .traits-list > :nth-child(even) {
+    margin-top: 20px;
+    transform: translateY(10px);
+  }
+
+  .trait-item{
+    font-size: 16px;
+  }
+
+
+
 }

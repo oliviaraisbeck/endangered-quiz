@@ -261,7 +261,7 @@
   .homepage-middle{
     margin-left: auto;
     margin-right: auto;
-    width: max(70%, 550px);
+    width: max(80%, 550px);
     text-align: left;
   }
 
@@ -330,6 +330,45 @@
     display: none;
   }
 
+  .banner-button{
+    width: 16rem;
+    height: 4rem;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .banner-text {
+    position: absolute;
+    top: 45%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  .about-animal-section{
+    display: block;
+    gap: 0rem;
+  }
+
+  .homepage-middle{
+    margin-left: auto;
+    margin-right: auto;
+    width: max(80%, 440px);
+    text-align: left;
+  }
+
+  .about-animal-text{
+    width: 100%;
+  }
+
+  .animals-grid {
+    margin-left: auto;
+    margin-right: auto;
+    width: max(70%, 480px);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
 }
 
 @media (max-width: 480px) {
@@ -340,4 +379,6 @@
     font-size: 0.9rem;
     padding: 8px 16px;
   }
+
+  
 }
