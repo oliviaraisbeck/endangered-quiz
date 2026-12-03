@@ -434,6 +434,35 @@
     font-size: 16px;
   }
 
+}
 
+@media (max-width: 480px){
+  .results-header-grid{
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+    "polaroid"
+    "info"
+    "buttons"
+    "why";
+  }
+
+  .polaroid {
+    position: relative;
+    margin: auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .trait-item{
+    font-size: 13px;
+  }
+
+  .endangered-info {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-left: 0rem;
+    margin-right: 0rem;
+  }
 
 }

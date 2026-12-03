@@ -372,12 +372,54 @@
 
 @media (max-width: 480px) {
   .stat-line h1 {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
   }
-  .banner-text button {
+  .banner-text {
+    position: absolute;
+    top: 30%;
+    left: 70%;
+  }
+
+  .banner-button{
     font-size: 0.9rem;
     padding: 8px 16px;
+    width: 10rem;
   }
+
+  .homepage-middle{
+    margin-left: auto;
+    margin-right: auto;
+    width: max(80%, 300px);
+    text-align: left;
+  }
+
+
+  .animals-grid {
+    margin-left: auto;
+    margin-right: auto;
+    width: max(70%, 300px);
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); 
+  }
+
+  .navs{
+    gap: 20px;
+  }
+
+  .animal-section:nth-child(n) { /*have to redraw*/
+    border-right: none;
+  }
+  .mission-text {
+  position: absolute;
+  top: 0%;
+  left: 10%;
+  text-align: left;
+}
+
+  .mission-line h3{
+  font-size: 14px;
+  }
+
 
   
 }

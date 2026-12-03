@@ -128,5 +128,17 @@ html {
 
 /*TODO: phone screen stuff do late */
 @media (max-width: 480px) {
+  .scale-labels {
+    font-size: 12px;
+  }
+
+  .option-text {
+    font-size: 12px;
+    width: 40px;
+  }
+  .options {
+    gap: 4vw;
+  }
+
 }
 

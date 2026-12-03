@@ -238,17 +238,26 @@
   }
 }
 
-/*@media (max-width: 700px) {
-  .container {
-    padding: 2rem 1rem;
+@media (max-width: 480px){
+  .animal-top-nav button{
+    max-width: 8rem;
   }
-
   .animal-header-text h1 {
     font-size: 2rem;
   }
-
-  .trait-header {
-    flex-direction: column;
-    gap: 0.5rem;
+  .status-item {
+    width: 3rem;
   }
-}*/
+
+.status-circle {
+  width: 35px;
+  height: 35px;
+}
+
+.status-label {
+  margin-top: 0.5rem;
+  font-size: 0.65rem;
+}
+
+  
+}
