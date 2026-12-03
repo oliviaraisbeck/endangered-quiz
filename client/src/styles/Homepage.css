@@ -63,7 +63,7 @@
   gap: 1rem;
   padding-bottom: 1rem;
 }
-
+  
 .logo-img-wrapper{
   height: 100%;
   display: flex;
@@ -326,9 +326,6 @@
 }
 
 @media (max-width: 600px){
-  .logo-img-wrapper{
-    display: none;
-  }
 
   .banner-button{
     width: 16rem;
@@ -345,10 +342,14 @@
     text-align: center;
   }
 
-  .about-animal-section{
-    display: block;
-    gap: 0rem;
+  .about-animal-section p{
+    max-width: none;
   }
+
+  .logo-img-wrapper{
+    display: none;
+  }
+
 
   .homepage-middle{
     margin-left: auto;
@@ -357,9 +358,7 @@
     text-align: left;
   }
 
-  .about-animal-text{
-    width: 100%;
-  }
+
 
   .animals-grid {
     margin-left: auto;
