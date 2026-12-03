@@ -53,7 +53,7 @@ const HomePage = () => {
       </div>
       <div className="homepage-middle">
         <div className="about-animal-section">
-          <div>
+          <div className="about-animal-text">
             <h2> About Your Animal Ally</h2>
             <p>The Animal Ally Quiz matches your unique traits with one of 32 endangered animals. Take the quiz to find out more about yourself, and how you can make a difference for your critter.  </p>
             <div className="navs">
